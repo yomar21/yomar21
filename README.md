@@ -1,11 +1,11 @@
-# ¡Hola, soy Yomar! 👋
+# ¡Hola, soy Yomar! 
 
 ### Estudiante de Ingeniería Civil en Informática y Telecomunicaciones
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yomar-jose-perez-guanipa-024237429)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yomar21)
 
-## 🚀 Sobre mí
+##  Sobre mí
 
 Soy estudiante de Ingeniería Civil en Informática y Telecomunicaciones en la Universidad Diego Portales, Chile.
 
@@ -17,7 +17,7 @@ Disfruto desarrollar aplicaciones, trabajar con datos y enfrentar problemas que 
 - 📊 Promedio académico: 6.0/7.0.
 - 🏆 Top 11% de mi generación.
 - 🌱 En constante aprendizaje.
-- 💼 Interesado en nuevas oportunidades y desafíos profesionales.
+- 💼 En busca de mi primera practica profesional, nuevas oportunidades y desafíos profesionales.
 
 ---
 
@@ -114,7 +114,7 @@ Diseño de una base de datos centralizada para gestionar empleados, turnos, prod
 
 ---
 
-## 🤝 Conectemos
+##  Conectemos
 
 Siempre estoy dispuesto a aprender, compartir conocimientos y colaborar en proyectos que representen nuevos desafíos.
 
